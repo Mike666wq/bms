@@ -6,7 +6,7 @@
 - 内置**模拟设备**，没有实机也能完整演示与自测；
 - 数据落盘为 **SQLite**，支持按周期**分期分库**与流式导出。
 
-> 当前版本：1.3.0。源码、构建脚本、云端模块与最新 Release 均以本目录为准；运行包由 GitHub Actions 从标签源码在干净 Windows Runner 上构建并发布。协议依据《串口通信协议 V1.1》，针对特定 BMS 设备。开发进度见 [CHANGELOG.md](CHANGELOG.md)。
+> 当前版本：1.3.22。源码、构建脚本、云端模块与最新 Release 均以本目录为准；运行包由 GitHub Actions 从标签源码在干净 Windows Runner 上构建并发布。协议依据《串口通信协议 V1.1》，针对特定 BMS 设备。开发进度见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 界面预览
 
@@ -143,4 +143,17 @@ BmsSerialDemo/
 
 ## 许可证
 
-尚未附带开源许可证（保留所有权利）。如需以 MIT / Apache-2.0 等协议开源，请先补充 LICENSE 文件。
+Copyright (c) 2026 bbben. All rights reserved.
+
+本项目为定制化的电池实时监控与本地网关软件，自有部分采用专有授权。本仓库在 GitHub 公开，任何人可按 GitHub 适用条款浏览，并行使平台授予的权限，包括公开查看及在 GitHub 站内 fork。
+
+除另有书面授权外，本声明不授予部署、运行、修改或再分发本项目专有代码及制品的许可。既有书面授权继续按其条款生效。完整条款见 [LICENSE](LICENSE)。
+
+第三方组件继续适用各自原有许可：
+
+| 组件 | 位置 | 许可 |
+|---|---|---|
+| System.Data.SQLite / SQLite.Interop | `lib/System.Data.SQLite.dll`、`x64/`、`x86/` | SQLite 公有领域 + System.Data.SQLite 原许可 |
+| .NET Framework | 运行环境 | Microsoft 许可 |
+
+`data/` 中的实验数据属于使用者自己的采集结果，不在本声明范围内。
